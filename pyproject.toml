@@ -1,0 +1,38 @@
+[project]
+name = "ai-customer-support-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Himanshu Pandey", email = "pandeyji2330@gmail.com" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi[standard]>=0.162.5",
+    "google-api-python-client>=2.202.0",
+    "google-auth>=2.63.1",
+    "google-genai>=2.33.0",
+    "groq>=1.7.0",
+    "ipykernel>=7.3.0",
+    "langchain>=1.4.10",
+    "langgraph>=1.2.24",
+    "psycopg[binary]>=3.3.9",
+    "pydantic-ai-slim[anthropic]>=2.54.0",
+    "pydantic-settings>=2.15.0",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+ai-customer-support-agent = "ai_customer_support_agent:main"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "google-auth-oauthlib>=1.5.0",
+    "ipykernel>=7.3.0",
+    "nest-asyncio>=1.6.0",
+    "pydantic-evals>=2.54.0",
+]
