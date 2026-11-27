@@ -14,7 +14,7 @@ class Settings(BaseSettings):
     agent_model: str = "groq:qwen/qwen3.8-27b"
     poll_interval_seconds: int = 60
     dashboard_username: str = "admin"
-    dashboard_password: str = ""
+    dashboard_password: str = "app123"
 
 
 settings = Settings()
