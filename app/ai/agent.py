@@ -88,3 +88,5 @@ def write_reply(thread: str, section: str) -> AgentReply:
     prompt = f"Section picked by the classifier: {section}\n\n{thread}"
     return support_agent.run_sync(prompt).output
 # Define PydanticAI support agent logic
+
+# Define PydanticAI support agent logic
