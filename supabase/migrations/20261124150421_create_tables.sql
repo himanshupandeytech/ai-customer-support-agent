@@ -48,3 +48,4 @@ alter table events enable row level security;
 alter table tickets enable row level security;
 alter table messages enable row level security;
 alter table knowledge_base enable row level security;
+# Create initial database tables and schema
