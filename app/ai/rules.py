@@ -36,3 +36,4 @@ def next_step(issue: Issue) -> str:
     # Seam splits and anything unexpected go to a person.
     return "escalate"
     
+# Implement knowledge base escalation rules
