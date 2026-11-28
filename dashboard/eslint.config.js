@@ -23,3 +23,5 @@ export default defineConfig([
     },
   },
 ])
+
+// Configure ESLint rules for dashboard
