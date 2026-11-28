@@ -83,3 +83,5 @@ dashboard = Path(__file__).resolve().parent.parent / "dashboard" / "dist"
 if dashboard.exists():
     app.mount("/", StaticFiles(directory=dashboard, html=True), name="dashboard")
 # Setup FastAPI application entry point
+
+# Setup FastAPI application entry point
