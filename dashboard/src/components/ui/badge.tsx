@@ -46,3 +46,5 @@ function Badge({
 }
 
 export { Badge, badgeVariants }
+
+// Render UI badge component primitive
