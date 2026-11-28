@@ -227,3 +227,5 @@ export const useTheme = () => {
 
   return context
 }
+
+// Provide dark and light theme context
