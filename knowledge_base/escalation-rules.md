@@ -13,3 +13,4 @@ Hand the email to a colleague when the customer:
 
 ## What the customer hears
 When a colleague takes over, the customer gets a short note in their own language: we received the message, and a colleague replies within one business day.
+
