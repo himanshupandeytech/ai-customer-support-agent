@@ -19,3 +19,5 @@ class Settings(BaseSettings):
 
 settings = Settings()
 # Load environment configuration and settings
+
+# Load environment configuration and settings
