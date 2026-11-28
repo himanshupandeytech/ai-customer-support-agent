@@ -49,3 +49,4 @@ class Decision(BaseModel):
     reason: str
     proposed_action: str | None = None
     
+# Define Pydantic data validation schemas
