@@ -11,3 +11,4 @@ from app.ai.decide import decide
 question = "Panel 4 of my HP-S3 is cracked. Order 112-4839201-5528341"
 decision = decide(question)
 print(decision.model_dump_json(indent=2))
+# Experiment with local support pipeline
