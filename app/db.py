@@ -126,3 +126,4 @@ def update_knowledge_base_entry(entry_id: int, title: str, content: str) -> dict
             """,
             (title, content, entry_id),
         ).fetchone()
+# Manage database connections and queries
