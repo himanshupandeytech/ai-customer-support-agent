@@ -113,3 +113,5 @@ export {
   TableCell,
   TableCaption,
 }
+
+// Render UI data table component
