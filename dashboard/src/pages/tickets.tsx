@@ -76,3 +76,4 @@ export function TicketsPage() {
     </div>
   )
 }
+// Render support tickets management page
