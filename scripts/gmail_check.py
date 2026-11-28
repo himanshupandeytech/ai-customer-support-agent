@@ -11,3 +11,4 @@ print(get_body(message)[:500])
 
 gmail.send_reply(message, "Thanks, we received your email.")
 print("Reply sent")
+# Test Gmail connection and email fetching
