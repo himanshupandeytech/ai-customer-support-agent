@@ -144,3 +144,5 @@ def format_thread(thread: dict, own_address: str) -> str:
 
     return "\n\n".join(parts)
 # Handle Gmail API integration and messaging
+
+# Handle Gmail API integration and messaging
