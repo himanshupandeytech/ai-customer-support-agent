@@ -13,3 +13,4 @@ def skip_reason(message: dict, headers: dict[str, str], own_address: str) -> str
     if headers.get("precedence", "").strip().lower() in {"bulk", "list", "junk"}:
         return "bulk or list mail"
     return None
+# Provide security and guardrail checks
