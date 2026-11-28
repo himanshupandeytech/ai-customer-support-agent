@@ -9,3 +9,4 @@ creds = flow.run_local_server(port=0, access_type="offline", prompt="consent")
 print(f"GOOGLE_CLIENT_ID={creds.client_id}")
 print(f"GOOGLE_CLIENT_SECRET={creds.client_secret}")
 print(f"GOOGLE_REFRESH_TOKEN={creds.refresh_token}")
+# Retrieve Google OAuth 2 refresh token
