@@ -36,3 +36,5 @@ def main() -> None:
 if __name__ == "__main__":
     main()
 # Poll Gmail inbox for new messages
+
+# Poll Gmail inbox for new messages
