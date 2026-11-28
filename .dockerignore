@@ -8,3 +8,4 @@ knowledge_base
 dashboard/node_modules
 dashboard/dist
 # Exclude local dev and cache files from Docker image
+
