@@ -85,3 +85,5 @@ function TabsContent({
 }
 
 export { Tabs, TabsList, TabsTrigger, TabsContent, tabsListVariants }
+
+// Render UI tab navigation component
