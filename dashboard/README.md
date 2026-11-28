@@ -1,23 +1,19 @@
-# React + TypeScript + Vite + shadcn/ui
+# Admin Dashboard
 
-This is a template for a new Vite project with React, TypeScript, and shadcn/ui.
+A React-based dashboard for managing the AI customer support agent, tickets, and knowledge base.
 
-## Adding components
+## Tech Stack
 
-To add components to your app, run the following command:
+- **Framework**: [Vite](https://vitejs.dev/) with [React](https://reactjs.org/) and [TypeScript](https://www.typescriptlang.org/).
+- **UI Components**: [shadcn/ui](https://ui.shadcn.com/) and [Tailwind CSS](https://tailwindcss.com/).
 
-```bash
-npx shadcn@latest add button
-```
+## Features
 
-This will place the ui components in the `src/components` directory.
+- **Tickets**: View and manage customer support tickets.
+- **Knowledge Base**: Manage documents used by the AI agent.
+- **Events**: Monitor system events and agent actions.
 
-## Using components
+## Development
 
-To use the components in your app, import them as follows:
-
-```tsx
-import { Button } from "@/components/ui/button"
-```
-
-
+1. Install dependencies: `npm install`
+2. Start development server: `npm run dev`
