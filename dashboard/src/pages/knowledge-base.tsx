@@ -76,3 +76,4 @@ export function KnowledgeBasePage() {
     </div>
   )
 }
+// Render knowledge base management page
