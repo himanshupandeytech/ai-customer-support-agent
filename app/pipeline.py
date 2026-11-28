@@ -63,3 +63,4 @@ def process(gmail: Gmail, message_id: str) -> tuple[str, dict]:
         db.update_ticket(ticket_id, "answered", decision.section)
     return "processed", decision.model_dump()
     
+# Execute two-stage support processing pipeline
