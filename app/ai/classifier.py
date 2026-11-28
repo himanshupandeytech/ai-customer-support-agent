@@ -42,3 +42,4 @@ classifier = Agent(
 
 def classify(thread: str) -> Classification:
     return classifier.run_sync(thread).output
+# Classify incoming customer support emails
