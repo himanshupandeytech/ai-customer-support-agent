@@ -17,3 +17,4 @@ services:
   poller:
     <<: *app
     command: ["python", "-m", "app.poller"]
+# Multi-container setup for FastAPI, Gmail poller, and PostgreSQL
