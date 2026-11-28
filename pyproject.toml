@@ -37,3 +37,5 @@ dev = [
     "nest-asyncio>=1.6.0",
     "pydantic-evals>=2.54.0",
 ]
+
+# Python project dependencies and package configuration
