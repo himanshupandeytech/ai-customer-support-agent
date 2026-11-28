@@ -25,3 +25,4 @@ with db.connect() as conn:
                 (section, title, content),
             )
         print(f"{path.stem}: {len(rows)} entries")
+# Seed knowledge base content into database
