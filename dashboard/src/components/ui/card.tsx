@@ -100,3 +100,5 @@ export {
   CardDescription,
   CardContent,
 }
+
+// Render UI card container component
