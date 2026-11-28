@@ -143,3 +143,4 @@ def format_thread(thread: dict, own_address: str) -> str:
         parts.append(f"{role} ({sender}):\n{strip_quoted(get_body(message))}")
 
     return "\n\n".join(parts)
+# Handle Gmail API integration and messaging
