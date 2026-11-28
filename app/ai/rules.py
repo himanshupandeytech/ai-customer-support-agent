@@ -37,3 +37,5 @@ def next_step(issue: Issue) -> str:
     return "escalate"
     
 # Implement knowledge base escalation rules
+
+# Implement knowledge base escalation rules
