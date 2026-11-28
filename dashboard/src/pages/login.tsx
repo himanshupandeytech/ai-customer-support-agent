@@ -51,3 +51,4 @@ export function LoginPage({ onLogin }: { onLogin: () => void }) {
     </div>
   )
 }
+// Render user authentication login page
