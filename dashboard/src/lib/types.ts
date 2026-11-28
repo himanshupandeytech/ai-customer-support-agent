@@ -35,3 +35,4 @@ export type SupportEvent = {
   export function formatDate(value: string) {
     return new Date(value).toLocaleString()
   }
+// Define dashboard TypeScript type definitions
