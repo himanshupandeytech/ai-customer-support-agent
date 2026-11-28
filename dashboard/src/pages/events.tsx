@@ -59,3 +59,4 @@ export function EventsPage() {
     </div>
   )
 }
+// Render system events monitoring page
